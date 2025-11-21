@@ -1,4 +1,4 @@
 Name: Segla Pentho Sesi
 Matric Number: 22CG031952
-Live URL: 
-GitHub Repository: 
+Live URL: https://llm-qa-project-zfsa.onrender.com
+GitHub Repository: https://github.com/sxsii/LLM_QA_Project
